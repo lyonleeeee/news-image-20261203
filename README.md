@@ -1,6 +1,10 @@
 # news-image-20261203 — Thursday 3 December 2026 in one image
 
-An entry for the make.fun competition "Sum up 3 December's world news
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/lyonleeeee/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/lyonleeeee/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+An entry for the [make.fun](https://make.fun/bounty/news-image-20261203) competition "Sum up 3 December's world news
 in one image" ($100, top 50 entries split the prize). The image is a
 one-page newspaper front: 36 dated stories from Thursday 3 December
 2026 — 12 lead stories with a picture each, plus 24 one-line briefs —
